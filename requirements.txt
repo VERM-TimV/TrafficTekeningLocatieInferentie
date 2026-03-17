@@ -1,0 +1,9 @@
+easyocr
+Pillow
+pypdf
+geopy
+transformers
+streamlit
+pdf2image
+numpy
+pipeline
